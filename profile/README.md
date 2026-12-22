@@ -38,8 +38,8 @@ Some cloud properties are free. Others need a paid plan. On-premise engines read
 ## Documentation and testing
 
 - [Documentation](https://51degrees.com/documentation/index.html?utm_source=github&utm_medium=readme&utm_campaign=.github&utm_content=profile-readme&utm_term=documentation-and-testing)
-- [Tested versions](https://51degrees.com/documentation/4.5/_product_summaries__tested_versions.html?utm_source=github&utm_medium=readme&utm_campaign=.github&utm_content=profile-readme&utm_term=documentation-and-testing)
-- [Performance benchmarks](https://51degrees.com/documentation/4.5/_product_summaries__benchmarks.html?utm_source=github&utm_medium=readme&utm_campaign=.github&utm_content=profile-readme&utm_term=documentation-and-testing)
+- [Tested versions](https://51degrees.com/documentation/_product_summaries__tested_versions.html?utm_source=github&utm_medium=readme&utm_campaign=.github&utm_content=profile-readme&utm_term=documentation-and-testing)
+- [Performance benchmarks](https://51degrees.com/documentation/_product_summaries__benchmarks.html?utm_source=github&utm_medium=readme&utm_campaign=.github&utm_content=profile-readme&utm_term=documentation-and-testing)
 - [Automated test dashboard](https://github.com/51Degrees/common-ci/blob/main/DASHBOARD.md)
 - [Contributing guidelines](https://github.com/51Degrees/common-ci/blob/main/CONTRIBUTING.md)
 
